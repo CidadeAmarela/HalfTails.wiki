@@ -1,4 +1,6 @@
-Welcome to the HalfTails wiki!
+[old Tails discussions](https://tails.boum.org/blueprint/usb_install_and_upgrade/archive/) can be util for us.
+
+---
 
 As [Tails 2.X](https://tails.boum.org/news/version_2.0/index.en.html):
 * Debian 8 (Jessie)
