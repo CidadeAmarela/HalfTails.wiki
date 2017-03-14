@@ -4,7 +4,24 @@ All project's choices have some rationale.
 ## Preliminar choices and foundations
 
 Principles 
-* ...
+
+1. [generalized Darwinism](https://en.wikipedia.org/wiki/Universal_Darwinism) and maximal user-confirmation: good and secure software need good and trusted community.
+
+2. [Convention over configuration](https://en.wikipedia.org/wiki/Convention_over_configuration):  to reduce options and cost of the project.
+
+3. [Linus's Law](https://en.wikipedia.org/wiki/Linus's_Law) and *transparency*: applyes to reliable software and reliable distributions... And "open standars" are most reliable tham non-standard systems or protocols. 
+
+4. [Shortest path](https://en.wikipedia.org/wiki/Shortest_path_problem) and [fewest assumptions](https://en.wikipedia.org/wiki/Occam%27s_razor): over connection or over installation processes, less is "less risk". Simpler is better.
+
+Conclusions for a [Security-focused operating system](https://en.wikipedia.org/wiki/Security-focused_operating_system) (S-FOS): we can discard most of the "supposed S-FOS" systems applying P3 and some P1, and we can reduce candidates applying P1 and P4 principles. 
+
+PS: the principle P2 will be used only for minor project decisions.
+
+<!--
+* Supposed "S-FOS (as Kali) is better when developpers are safety experts" is *false* when we can't apply precedence of P3 (they are "experts into a black box").
+* Supposed "good S-FOS (as or Tin Hat Linux) developed by specialized *.com*" are not transparent, so lost  P3. 
+* Systems like TrustedBSD not survived ...  P1
+-->
 
 ### The HalfTails users and aims
 As showed by [reference use cases](https://github.com/CidadeAmarela/HalfTails/wiki/Best-Practices#reference-use-cases), the needs are simple and objective:
@@ -19,7 +36,8 @@ All with maximum safety and minimum cost.
 ...
 
 ### Tails choice
-[Tails](https://tails.boum.org/index.en.html) aims at preserving user's privacy and anonymity, and helps users to:
+
+Tails was used [by Snowden and many others](<https://en.wikipedia.org/wiki/Tails_(operating_system)>)... [Tails aims](https://tails.boum.org/index.en.html) at preserving user's privacy and anonymity, and helps users to:
 
 * use the Internet anonymously and circumvent censorship; (HalfTails **not need**)
 * all connections to the Internet are forced to go through the Tor network; (HalfTails **not need**)
