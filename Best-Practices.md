@@ -14,7 +14,7 @@ HTTPS from Mozilla Firefox... similar to Webmail but with stronger restrictions.
 ### SSH at terminal
 ... using the Gnome termimal .. the risks of `history`, trojans, etc.  
 
-## Other reccomendations
+## Other choices and reccomendations
 
 ### Internet provider 
 ...
