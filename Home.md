@@ -1,5 +1,6 @@
 * [[Rationale]]: the project choices rationale.
 * [[Best Practices]]: a Fast Guide to secure use and internet access.
+* [[Tails Guide topics selection]]: we can reuse a lot.
 
 &nbsp;
 
