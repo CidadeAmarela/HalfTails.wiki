@@ -1,8 +1,19 @@
 
 All project's choices have some rationale.
 
-### USB maker choice
+
+## Tails choice
 ...
+
+## Curatory process and rules
+....
+
+## Technical choices
+
+### USB maker choice and instructions
+
+* from all [Live USB](https://en.wikipedia.org/wiki/Live_USB), Linux is the most popular and secure... From [all Linux Live USB makers](https://en.wikipedia.org/wiki/List_of_tools_to_create_Live_USB_systems), `mkusb` is today the most recomended, even tham UNetbootin.  
+* `mkusb` installation  as https://help.ubuntu.com/community/mkusb/install-to-ubuntu-14.04.1
 
 ### ISO choice
 
