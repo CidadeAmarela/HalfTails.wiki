@@ -1,12 +1,30 @@
 
 All project's choices have some rationale.
 
+## Preliminar choices and foundations
 
-## Tails choice
+Principles 
+* ...
+
+### The HalfTails users and aims
+As showed by [reference use cases](https://github.com/CidadeAmarela/HalfTails/wiki/Best-Practices#reference-use-cases), the needs are simple and objective:
+* use pendrive as an "alternate system" to secure access to Internet or similar (protocols) net.
+* access internet by home, office or a reliable place, from reliable broadband provider.
+* access online services by HTTP, HTTPS, FTP, SFTP and SSH, only "standard basic" connections... Perhaps sobe peer-to-peer (in study to list the most used).
+* access online "classic" services as Webmail, Online-banking, and SSH terminals. 
+
+All with maximum safety and minimum cost.
+
+### Curatory process
 ...
 
-## Curatory process and rules
-....
+### Tails choice
+[Tails](https://tails.boum.org/index.en.html) aims at preserving user's privacy and anonymity, and helps users to:
+
+* use the Internet anonymously and circumvent censorship; (HalfTails **not need**)
+* all connections to the Internet are forced to go through the Tor network; (HalfTails **not need**)
+* leave no trace on the computer you are using unless you ask it explicitly;  (**half need**)
+* use state-of-the-art cryptographic tools to encrypt your files, emails and instant messaging. (**half need**)
 
 ## Technical choices
 
