@@ -1,11 +1,19 @@
 Welcome to the HalfTails wiki!
 
-```
+As [Tails 2.X](https://tails.boum.org/news/version_2.0/index.en.html):
+* Debian 8 (Jessie)
+* GNOME Shell.
+Portanto atualmente o live mais próximo disso é `debian-live-8.7.1-amd64-gnome-desktop.iso`
+(não confundir com  [*blend*s](http://cdimage.debian.org/cdimage/blends-live/8.5.0/amd64/iso-hybrid/)).
 
+```
     # the document:
-    wget -c http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-8.7.1-amd64-standard.iso
-    
+    wget -c http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-8.7.1-amd64-gnome-desktop.iso
+
+# or debian-live-8.7.1-amd64-standard.iso
+        
     # the checksums:
+
     wget -c http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/MD5SUMS
     wget -c http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/SHA1SUMS
     wget -c http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/SHA256SUMS
