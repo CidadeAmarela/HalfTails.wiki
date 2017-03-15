@@ -27,7 +27,24 @@ PS: the principle P2 will be used only for minor project decisions.
 * Systems like TrustedBSD not survived ...  P1
 -->
 
-### The HalfTails users and aims
+### Informal and contextualization
+
+Live USB pendrives are used for the purposes of **secure transactions** e.g. banking, payments, secure e-mail, SSH conection, etc.
+
+*Less secure than a CD-ROM*
+
+> The value of a Live USB or Live CD for secure transactions comes from the fact that they create a non-persisting in memory system based on a read only ISO image. That prevents all malware attacks to the local file system from being effective beyond the single session of the attack.
+>
+>Upon reboot nothing from any previous session exists as it is all recreated again from that same read only ISO image that started previous session in memory. 
+> <br/> [Zedman at security.stackexchange.com](https://security.stackexchange.com/a/73547/140435)
+
+That fact also prevents patching of a Live USB stick. While the system might act as if it were taking a patch during the session there would be no persistent change in the media thus no updated behavior on the next boot.
+
+You are right to want the latest browser etc. for your session so you are faced with two choices. You could update your browser every time you boot knowing it would not persist or you could periodically update your ISO image by creating a custom Ubuntu Live USB using their tools and instructions.
+
+
+*The HalfTails users and aims*
+
 As showed by [reference use cases](https://github.com/CidadeAmarela/HalfTails/wiki/Best-Practices#reference-use-cases), the needs are simple and objective:
 * use pendrive as an "alternate system" to secure access to Internet or similar (protocols) net.
 * access internet by home, office or a reliable place, from reliable broadband provider.
@@ -70,4 +87,10 @@ NOTES
 * for future check "lean ISO", perhaps [*blend*s](http://cdimage.debian.org/cdimage/blends-live/8.5.0/amd64/iso-hybrid/).
 
 * [old Tails discussions](https://tails.boum.org/blueprint/usb_install_and_upgrade/archive/) can be util for us.
+
+* Comparing: [lifehacker.com/linux-security-distros-compared]http://lifehacker.com/linux-security-distros-compared-tails-vs-kali-vs-qub-1658139404) and [bestvpn.com/blog/linux-distributions-built-for-security](https://www.bestvpn.com/blog/10314/linux-distributions-built-for-security-and-anonymity/),
+
+   * https://www.privacy-cd.org  (Ubuntu Privacy Remix ..  No network connection?)
+   * https://www.kali.org/downloads
+   * ...
 
