@@ -3,6 +3,10 @@ All project's choices have some rationale.
 
 ## Preliminar choices and foundations
 
+* short-term perspectives = use Tails as simple inspiration.
+* long-term perspectives = build a Tails Without Tor.
+
+<!--
 Principles 
 
 1. [generalized Darwinism](https://en.wikipedia.org/wiki/Universal_Darwinism) and maximal user-confirmation: good and secure software need good and trusted community.
@@ -17,7 +21,7 @@ Conclusions for a [Security-focused operating system](https://en.wikipedia.org/w
 
 PS: the principle P2 will be used only for minor project decisions.
 
-<!--
+- - - - - 
 * Supposed "S-FOS (as Kali) is better when developpers are safety experts" is *false* when we can't apply precedence of P3 (they are "experts into a black box").
 * Supposed "good S-FOS (as or Tin Hat Linux) developed by specialized *.com*" are not transparent, so lost  P3. 
 * Systems like TrustedBSD not survived ...  P1
