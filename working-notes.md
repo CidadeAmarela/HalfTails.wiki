@@ -7,4 +7,6 @@
 * [Tails issue#5942, "Temporarily disable Tor"](https://labs.riseup.net/code/issues/5942)... But not all without T
 or... 
 
-* 
+* https://security.stackexchange.com/questions/73178/securing-live-ubuntu-usb-drive
+
+* ...
