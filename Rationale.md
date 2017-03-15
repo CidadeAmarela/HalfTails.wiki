@@ -40,9 +40,6 @@ Live USB pendrives are used for the purposes of **secure transactions** e.g. ban
 
 That fact also prevents patching of a Live USB stick. While the system might act as if it were taking a patch during the session there would be no persistent change in the media thus no updated behavior on the next boot.
 
-You are right to want the latest browser etc. for your session so you are faced with two choices. You could update your browser every time you boot knowing it would not persist or you could periodically update your ISO image by creating a custom Ubuntu Live USB using their tools and instructions.
-
-
 *The HalfTails users and aims*
 
 As showed by [reference use cases](https://github.com/CidadeAmarela/HalfTails/wiki/Best-Practices#reference-use-cases), the needs are simple and objective:
@@ -88,7 +85,7 @@ NOTES
 
 * [old Tails discussions](https://tails.boum.org/blueprint/usb_install_and_upgrade/archive/) can be util for us.
 
-* Comparing: [lifehacker.com/linux-security-distros-compared]http://lifehacker.com/linux-security-distros-compared-tails-vs-kali-vs-qub-1658139404) and [bestvpn.com/blog/linux-distributions-built-for-security](https://www.bestvpn.com/blog/10314/linux-distributions-built-for-security-and-anonymity/),
+* Comparing: [lifehacker.com/linux-security-distros-compared](http://lifehacker.com/linux-security-distros-compared-tails-vs-kali-vs-qub-1658139404) and [bestvpn.com/blog/linux-distributions-built-for-security](https://www.bestvpn.com/blog/10314/linux-distributions-built-for-security-and-anonymity/),
 
    * https://www.privacy-cd.org  (Ubuntu Privacy Remix ..  No network connection?)
    * https://www.kali.org/downloads
