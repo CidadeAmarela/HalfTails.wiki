@@ -1,4 +1,5 @@
 
+About problems with HalfTails, https://stackoverflow.com/q/42857281/287948
 
 ## About similar projects 
 
